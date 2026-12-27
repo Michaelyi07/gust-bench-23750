@@ -1,0 +1,170 @@
+collection	object	type	data	material	creator	method	grant
+01  /  Mainsail	Canvas_1	MESH	Canvas_1	Ripstop 1 / Field, Ripstop 1 / Webbing, Ripstop 1 / Reef band, Ripstop 1 / Felled seam	本单交付方	original / AI-assisted bpy	G1
+01  /  Mainsail	Clew_1	EMPTY	-	-	本单交付方	original / AI-assisted bpy	G1
+02  /  Staysail	Canvas_2	MESH	Canvas_2	Ripstop 2 / Field, Ripstop 2 / Webbing, Ripstop 2 / Reef band, Ripstop 2 / Felled seam	本单交付方	original / AI-assisted bpy	G1
+02  /  Staysail	Clew_2	EMPTY	-	-	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Chassis	MESH	Chassis	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck rivet	MESH	Deck rivet	Machined silver	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck rivet.001	MESH	Deck rivet.001	Machined silver	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck rivet.002	MESH	Deck rivet.002	Machined silver	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck rivet.003	MESH	Deck rivet.003	Machined silver	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck slat	MESH	Deck slat	Honey teak	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck slat.001	MESH	Deck slat.001	Honey teak	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck slat.002	MESH	Deck slat.002	Honey teak	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck slat.003	MESH	Deck slat.003	Honey teak	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck slat.004	MESH	Deck slat.004	Honey teak	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck slat.005	MESH	Deck slat.005	Honey teak	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck slat.006	MESH	Deck slat.006	Honey teak	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck slat.007	MESH	Deck slat.007	Honey teak	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Deck slat.008	MESH	Deck slat.008	Honey teak	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Levelling foot	MESH	Levelling foot	EPDM	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Levelling foot.001	MESH	Levelling foot.001	EPDM	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Levelling foot.002	MESH	Levelling foot.002	EPDM	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Levelling foot.003	MESH	Levelling foot.003	EPDM	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Name plate	FONT	Name plate	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+10   /   Balance bed	Reveal	MESH	Reveal	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Centimetres	FONT	Centimetres	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Centimetres.001	FONT	Centimetres.001	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Centimetres.002	FONT	Centimetres.002	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Centimetres.003	FONT	Centimetres.003	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Centimetres.004	FONT	Centimetres.004	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Centimetres.005	FONT	Centimetres.005	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Clew tensioner	MESH	Clew tensioner	Machined silver	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Cringle	MESH	Cringle	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Cringle.001	MESH	Cringle.001	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Cringle.002	MESH	Cringle.002	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Cursor	MESH	Cursor	Safety vermilion	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Deck eye	MESH	Deck eye	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Deck eye.001	MESH	Deck eye.001	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Ferrule	MESH	Ferrule	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Ferrule.001	MESH	Ferrule.001	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Ferrule.002	MESH	Ferrule.002	EPDM	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Ferrule.003	MESH	Ferrule.003	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Ferrule.004	MESH	Ferrule.004	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Ferrule.005	MESH	Ferrule.005	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation	MESH	Graduation	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.001	MESH	Graduation.001	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.002	MESH	Graduation.002	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.003	MESH	Graduation.003	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.004	MESH	Graduation.004	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.005	MESH	Graduation.005	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.006	MESH	Graduation.006	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.007	MESH	Graduation.007	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.008	MESH	Graduation.008	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.009	MESH	Graduation.009	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.010	MESH	Graduation.010	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.011	MESH	Graduation.011	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.012	MESH	Graduation.012	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.013	MESH	Graduation.013	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.014	MESH	Graduation.014	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.015	MESH	Graduation.015	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.016	MESH	Graduation.016	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.017	MESH	Graduation.017	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.018	MESH	Graduation.018	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.019	MESH	Graduation.019	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.020	MESH	Graduation.020	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.021	MESH	Graduation.021	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.022	MESH	Graduation.022	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.023	MESH	Graduation.023	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.024	MESH	Graduation.024	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.025	MESH	Graduation.025	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Graduation.026	MESH	Graduation.026	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Halyard wrap	MESH	Halyard wrap	Braided line	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Halyard wrap.001	MESH	Halyard wrap.001	Braided line	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Halyard wrap.002	MESH	Halyard wrap.002	Braided line	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Halyard wrap.003	MESH	Halyard wrap.003	Braided line	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Halyard wrap.004	MESH	Halyard wrap.004	Braided line	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Lashing	CURVE	Lashing	Braided line	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Lashing.001	CURVE	Lashing.001	Braided line	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Lead screw	MESH	Lead screw	Machined silver	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Mast_1	MESH	Mast_1	Machined silver	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Outhaul	CURVE	Outhaul	Braided line	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Scale	MESH	Scale	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Sliding shoe	MESH	Sliding shoe	Safety vermilion	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Socket screw	MESH	Socket screw	Machined silver	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Socket screw.001	MESH	Socket screw.001	Machined silver	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Socket screw.002	MESH	Socket screw.002	Machined silver	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Socket screw.003	MESH	Socket screw.003	Machined silver	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Station	FONT	Station	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Stay	CURVE	Stay	Braided line	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Stay.001	CURVE	Stay.001	Braided line	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Track	MESH	Track	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Track.001	MESH	Track.001	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+21  /  Spars and standing rigging	Traveller way	MESH	Traveller way	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Centimetres.006	FONT	Centimetres.006	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Centimetres.007	FONT	Centimetres.007	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Centimetres.008	FONT	Centimetres.008	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Centimetres.009	FONT	Centimetres.009	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Centimetres.010	FONT	Centimetres.010	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Centimetres.011	FONT	Centimetres.011	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Clew tensioner.001	MESH	Clew tensioner.001	Machined silver	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Cringle.003	MESH	Cringle.003	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Cringle.004	MESH	Cringle.004	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Cringle.005	MESH	Cringle.005	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Cursor.001	MESH	Cursor.001	Safety vermilion	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Deck eye.002	MESH	Deck eye.002	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Deck eye.003	MESH	Deck eye.003	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Ferrule.006	MESH	Ferrule.006	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Ferrule.007	MESH	Ferrule.007	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Ferrule.008	MESH	Ferrule.008	EPDM	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Ferrule.009	MESH	Ferrule.009	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Ferrule.010	MESH	Ferrule.010	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Ferrule.011	MESH	Ferrule.011	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.027	MESH	Graduation.027	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.028	MESH	Graduation.028	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.029	MESH	Graduation.029	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.030	MESH	Graduation.030	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.031	MESH	Graduation.031	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.032	MESH	Graduation.032	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.033	MESH	Graduation.033	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.034	MESH	Graduation.034	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.035	MESH	Graduation.035	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.036	MESH	Graduation.036	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.037	MESH	Graduation.037	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.038	MESH	Graduation.038	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.039	MESH	Graduation.039	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.040	MESH	Graduation.040	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.041	MESH	Graduation.041	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.042	MESH	Graduation.042	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.043	MESH	Graduation.043	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.044	MESH	Graduation.044	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.045	MESH	Graduation.045	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.046	MESH	Graduation.046	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.047	MESH	Graduation.047	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.048	MESH	Graduation.048	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.049	MESH	Graduation.049	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.050	MESH	Graduation.050	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.051	MESH	Graduation.051	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.052	MESH	Graduation.052	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Graduation.053	MESH	Graduation.053	Ivory enamel	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Halyard wrap.005	MESH	Halyard wrap.005	Braided line	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Halyard wrap.006	MESH	Halyard wrap.006	Braided line	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Halyard wrap.007	MESH	Halyard wrap.007	Braided line	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Halyard wrap.008	MESH	Halyard wrap.008	Braided line	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Halyard wrap.009	MESH	Halyard wrap.009	Braided line	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Lashing.002	CURVE	Lashing.002	Braided line	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Lashing.003	CURVE	Lashing.003	Braided line	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Lead screw.001	MESH	Lead screw.001	Machined silver	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Mast_2	MESH	Mast_2	Machined silver	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Outhaul.001	CURVE	Outhaul.001	Braided line	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Scale.001	MESH	Scale.001	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Sliding shoe.001	MESH	Sliding shoe.001	Safety vermilion	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Socket screw.004	MESH	Socket screw.004	Machined silver	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Socket screw.005	MESH	Socket screw.005	Machined silver	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Socket screw.006	MESH	Socket screw.006	Machined silver	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Socket screw.007	MESH	Socket screw.007	Machined silver	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Station.001	FONT	Station.001	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Stay.002	CURVE	Stay.002	Braided line	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Stay.003	CURVE	Stay.003	Braided line	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Track.002	MESH	Track.002	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Track.003	MESH	Track.003	Anodized brass	本单交付方	original / AI-assisted bpy	G1
+22  /  Spars and standing rigging	Traveller way.001	MESH	Traveller way.001	Deep sea powder coat	本单交付方	original / AI-assisted bpy	G1
+90   /   Studio	A   /   Main	CAMERA	A   /   Main	-	本单交付方	original / AI-assisted bpy	G1
+90   /   Studio	Amber kicker	LIGHT	Amber kicker	-	本单交付方	original / AI-assisted bpy	G1
+90   /   Studio	B   /   Section	CAMERA	B   /   Section	-	本单交付方	original / AI-assisted bpy	G1
+90   /   Studio	C   /   Backlight	CAMERA	C   /   Backlight	-	本单交付方	original / AI-assisted bpy	G1
+90   /   Studio	Cool edge	LIGHT	Cool edge	-	本单交付方	original / AI-assisted bpy	G1
+90   /   Studio	Port silk	LIGHT	Port silk	-	本单交付方	original / AI-assisted bpy	G1
+90   /   Studio	Studio floor	MESH	Studio floor	Midnight stage	本单交付方	original / AI-assisted bpy	G1
+Air circuit 1	Gust_1	EMPTY	-	-	本单交付方	original / AI-assisted bpy	G1
+Air circuit 2	Gust_2	EMPTY	-	-	本单交付方	original / AI-assisted bpy	G1
